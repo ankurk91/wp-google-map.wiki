@@ -1,0 +1,5 @@
+# Google Map Plugin for WordPress
+
+
+### TOC
+* [Add your own styles](https://github.com/ankurk91/wp-google-map/wiki/How-to-add-your-own-styles)
