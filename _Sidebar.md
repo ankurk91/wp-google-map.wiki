@@ -1,0 +1,1 @@
+https://wordpress.org/plugins/ank-google-map/
