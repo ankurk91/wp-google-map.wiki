@@ -4,3 +4,4 @@
 ### TOC
 * [Add your own styles](https://github.com/ankurk91/wp-google-map/wiki/How-to-add-your-own-styles)
 * [Utilise actions](https://github.com/ankurk91/wp-google-map/wiki/How-to-add-your-own-styles)
+* [Hook into JS](https://github.com/ankurk91/wp-google-map/wiki/Hook-into-JS)
