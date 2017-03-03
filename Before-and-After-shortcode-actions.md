@@ -4,7 +4,7 @@ This plugin exposes some handful actions that allows you to do something before 
 
 **Examples**
 * Disable Google Map API script
-```
+```php
 // wp-content/yourtheme/functions.php
 add_action('agm-after-shortcode', function () {
     wp_dequeue_script('agm-google-map-api');
