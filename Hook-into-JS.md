@@ -7,12 +7,14 @@ All exposed variables are named spaced in ```AGM``` global variable.
 ```js
 window.addEventListener('agm.loaded', function (e) {
     // do something after map is loaded
+    console.log(AGM);
 }, false);
 ```
 
-**Do something with exposed variables**
+**Add Transit layer to map**
 ```js
-window.addEventListener('agm.loaded', function (e) {
-    console.log(window.AGM);
+window.addEventListener('agm.loaded', function (e) {    
+    var transitLayer = new google.maps.TransitLayer();
+    transitLayer.setMap(AGM.map);
 }, false);
 ```
