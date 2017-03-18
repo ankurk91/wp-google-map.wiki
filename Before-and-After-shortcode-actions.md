@@ -2,7 +2,7 @@ This plugin exposes some handful actions that allows you to do something before 
 * ```agm-before-shortcode```
 * ```agm-after-shortcode```
 
-###Examples
+### Examples
 **Disable Google Map API script**
 ```php
 // wp-content/yourtheme/functions.php
