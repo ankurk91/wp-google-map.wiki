@@ -2,7 +2,7 @@ This plugin expose some global vars that allows you to interact with generated m
 All exposed variables are named spaced in ```AGM``` global variable.
 
 
-###Examples
+### Examples
 **Wait for Google map to be loaded**
 ```js
 window.addEventListener('agm.loaded', function (e) {
