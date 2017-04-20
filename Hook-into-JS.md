@@ -18,3 +18,13 @@ window.addEventListener('agm.loaded', function (e) {
     transitLayer.setMap(AGM.map);
 }, false);
 ```
+
+**Enable mouse wheel only on click**
+```js
+window.addEventListener('agm.loaded', function (e) {    
+    var map = AGM.map;
+    google.maps.event.addListener(map, 'click', function (event) {
+      map.setOptions({scrollwheel: true});
+    });
+  }, false);
+```
