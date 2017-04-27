@@ -7,7 +7,7 @@ All exposed variables are named spaced in ```AGM``` global variable.
 ```js
 window.addEventListener('agm.loaded', function (e) {
     // do something after map is loaded
-    console.log(AGM);
+    console.log(window.AGM);
 }, false);
 ```
 
@@ -15,16 +15,32 @@ window.addEventListener('agm.loaded', function (e) {
 ```js
 window.addEventListener('agm.loaded', function (e) {    
     var transitLayer = new google.maps.TransitLayer();
-    transitLayer.setMap(AGM.map);
+    transitLayer.setMap(window.AGM.map);
 }, false);
 ```
 
-**Enable mouse wheel only on click**
+**Enable mouse wheel only on when you click on map**
 ```js
 window.addEventListener('agm.loaded', function (e) {    
-    var map = AGM.map;
+    var map = window.AGM.map;
     google.maps.event.addListener(map, 'click', function (event) {
       map.setOptions({scrollwheel: true});
     });
   }, false);
+```
+
+**Change marker icon**
+```js
+window.addEventListener('agm.loaded', function (e) {
+  var marker = window.AGM.marker;
+  // adjust these according your needs
+  var iconObject = {
+    url: '/img/marker.png',
+    size: new google.maps.Size(48, 48),
+    origin: new google.maps.Point(0, 0),
+    anchor: new google.maps.Point(17, 34),
+    scaledSize: new google.maps.Size(128, 128),
+  };
+  marker.setIcon(iconObject);
+}, false);
 ```
