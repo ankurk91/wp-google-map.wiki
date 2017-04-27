@@ -1,6 +1,6 @@
 This plugin expose some global vars that allows you to interact with generated map.
 All exposed variables are named spaced in ```AGM``` global variable.
-
+You can place this code in your ```footer.php```, just before ```</body>``` tag.
 
 ### Examples
 **Wait for Google map to be loaded**
