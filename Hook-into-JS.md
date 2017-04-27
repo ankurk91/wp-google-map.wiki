@@ -31,9 +31,10 @@ window.addEventListener('agm.loaded', function (e) {
 
 **Change marker icon**
 ```js
+// https://developers.google.com/maps/documentation/javascript/markers
 window.addEventListener('agm.loaded', function (e) {
   var marker = window.AGM.marker;
-  // adjust these according your needs
+  // adjust these according to your needs
   var iconObject = {
     url: '/img/marker.png',
     size: new google.maps.Size(48, 48),
